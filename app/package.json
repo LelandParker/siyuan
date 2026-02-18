@@ -56,7 +56,7 @@
     "clean-webpack-plugin": "^4.0.0",
     "css-loader": "^6.7.1",
     "dayjs": "^1.11.5",
-    "electron": "33.4.1",
+    "electron": "35.7.5",
     "electron-builder": "26.0.8",
     "encoding": "^0.1.13",
     "esbuild-loader": "^3.0.1",
@@ -73,7 +73,7 @@
     "sass": "^1.53.0",
     "sass-loader": "^12.6.0",
     "typescript": "^4.7.4",
-    "webpack": "^5.94.0",
+    "webpack": "^5.104.1",
     "webpack-bundle-analyzer": "^4.5.0",
     "webpack-cli": "^4.10.0"
   },
